@@ -35,6 +35,9 @@ pipeline {
         always {
             junit allowEmptyResults: true,
                   testResults: 'test-results.xml'
+
+            archiveArtifacts artifacts: 'test-results.xml',
+                         allowEmptyArchive: true
         }
     }
 }
