@@ -7,5 +7,5 @@ def subtract(a, b):
 
 
 if __name__ == "__main__":
-    print("Jenkins CI/CD Demo")
+    print("Jenkins CI/CD Demo - Automatic Build Test")
     print("5 + 3 =", add(5, 3))
